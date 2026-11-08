@@ -10,6 +10,8 @@ analysis/    재현 가능한 분석 스크립트
   02_core_analysis.py    위험·간섭·공정·KPI 분석 → output/analysis_results.json, kpi_table.csv
   03_visuals.py          필수 시각자료 6종 + 보조 3종 → output/fig*.png
   04_sensitivity.py      위험지수 가중치 민감도(우선순위 강건성) → output/fig10_sensitivity.png
+  05_winter_fig.py       R8 동절기 기후전망 → output/fig11_winter.png
+  06_risk_work_concentration.py  위험작업 집중 시간·구역(구역×시각·일자×시각·Top10) → output/fig12_risk_work_concentration.png
 output/
   findings.md            9장 목차 기준 분석결과·해결안 초안 (PDF 작성 원고)
   risk_factors.md        미션1 위험요인 7개 상세 설명
@@ -26,6 +28,7 @@ report/      PDF 원고(part1~3.html) + style.css + build_pdf.py (WeasyPrint)
 python3 analysis/01_quality_check.py
 python3 analysis/02_core_analysis.py
 python3 analysis/03_visuals.py
+python3 analysis/06_risk_work_concentration.py   # 위험작업 집중 시간·구역
 ```
 의존성: pandas, openpyxl, matplotlib, NanumGothic 폰트
 
